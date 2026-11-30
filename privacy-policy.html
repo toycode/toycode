@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NOICpp 隐私政策 / Privacy Policy</title>
+<meta name="description" content="NOICpp 隐私政策：完全本地运行，不收集、不上传、不共享任何个人信息。">
+<!--
+  ============================================================
+  发布前必做（找到所有高亮的 TODO 占位符并替换）：
+    1. 【你的邮箱】 → 你的真实联系邮箱（中文版和英文版各一处）
+    2. 检查「四、网络访问」一节是否与实际行为一致：
+       若 NOICpp 有任何联网行为（检查更新 / 下载模板 / 拉取远程资源），
+       必须在这里写明用途、发送哪些数据，否则属于「隐私声明与实际行为不符」，
+       是常见的拒审原因。确认无联网则保持现在的写法。
+    3. 把 Last updated 的日期改成实际发布日期
+    4. 部署：
+       · GitHub Pages：新建仓库 → 上传本文件（改名 index.html 即可作为首页，
+         或保留文件名后访问 https://<user>.github.io/<repo>/privacy-policy.html）
+       · 任意静态托管：把本文件传上去即可，无需构建
+    5. 上线后自己打开链接确认能访问（审核员会点，404 会直接被拒）
+  ============================================================
+-->
+<style>
+  :root {
+    --bg: #ffffff;
+    --fg: #1f2328;
+    --muted: #57606a;
+    --line: #d8dee4;
+    --card: #f6f8fa;
+    --accent: #0e6fc9;
+    --todo: #fff3c4;
+    --todo-fg: #7a5b00;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0d1117;
+      --fg: #e6edf3;
+      --muted: #9198a1;
+      --line: #30363d;
+      --card: #161b22;
+      --accent: #4da3ff;
+      --todo: #3d2f00;
+      --todo-fg: #ffd866;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--fg);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Microsoft YaHei",
+                 "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", sans-serif;
+    font-size: 16px;
+    line-height: 1.75;
+  }
+  .wrap { max-width: 780px; margin: 0 auto; padding: 32px 20px 72px; }
+  header h1 { font-size: 1.9rem; margin: 0 0 6px; letter-spacing: .2px; }
+  header .sub { color: var(--muted); margin: 0 0 4px; font-size: .95rem; }
+  hr { border: 0; border-top: 1px solid var(--line); margin: 26px 0; }
+  h2 {
+    font-size: 1.18rem; margin: 34px 0 10px; padding-bottom: 6px;
+    border-bottom: 1px solid var(--line);
+  }
+  h3 { font-size: 1.02rem; margin: 22px 0 6px; }
+  p, li { color: var(--fg); }
+  ul { padding-left: 1.25em; }
+  li { margin: 4px 0; }
+  a { color: var(--accent); }
+  table { border-collapse: collapse; width: 100%; margin: 12px 0; font-size: .93rem; }
+  th, td { border: 1px solid var(--line); padding: 8px 10px; text-align: left; vertical-align: top; }
+  th { background: var(--card); font-weight: 600; }
+  code {
+    background: var(--card); border: 1px solid var(--line); border-radius: 4px;
+    padding: 1px 5px; font-size: .88em;
+    font-family: ui-monospace, SFMono-Regular, Consolas, "Liberation Mono", monospace;
+    word-break: break-all;
+  }
+  .todo {
+    background: var(--todo); color: var(--todo-fg);
+    border-radius: 4px; padding: 1px 6px; font-weight: 600;
+  }
+  .note {
+    background: var(--card); border: 1px solid var(--line); border-left: 3px solid var(--accent);
+    border-radius: 6px; padding: 12px 14px; margin: 18px 0; font-size: .93rem;
+  }
+  /* 语言切换（纯 CSS，无 JS） */
+  #lang-en:checked ~ .wrap .zh { display: none; }
+  #lang-zh:checked ~ .wrap .en { display: none; }
+  /* radio 本身不可见，但保留在 DOM 里才能被 label 点选 */
+  #lang-zh, #lang-en {
+    position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
+    overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0;
+  }
+  .switch {
+    position: sticky; top: 10px; z-index: 10;
+    display: inline-flex; gap: 6px; margin: 0 0 22px; padding: 4px;
+    border: 1px solid var(--line); border-radius: 999px; background: var(--card);
+    box-shadow: 0 1px 6px rgba(0,0,0,.06);
+  }
+  .switch label {
+    cursor: pointer; user-select: none; font-size: .92rem;
+    padding: 5px 16px; border-radius: 999px; color: var(--muted);
+  }
+  #lang-zh:checked ~ .wrap .switch label[for="lang-zh"],
+  #lang-en:checked ~ .wrap .switch label[for="lang-en"] {
+    background: var(--accent); color: #fff; font-weight: 600;
+  }
+  footer { margin-top: 46px; padding-top: 18px; border-top: 1px solid var(--line);
+           color: var(--muted); font-size: .88rem; }
+  @media print {
+    .switch { display: none; }
+    #lang-en:checked ~ .wrap .zh { display: block; }
+    #lang-zh:checked ~ .wrap .en { display: block; }
+    body { font-size: 12pt; }
+    a { text-decoration: none; color: inherit; }
+  }
+</style>
+</head>
+<body>
+
+<!-- 语言开关用 radio + 兄弟选择器实现，不依赖 JavaScript -->
+<input type="radio" name="lang" id="lang-zh" checked>
+<input type="radio" name="lang" id="lang-en">
+
+<div class="wrap">
+
+  <div class="switch">
+    <label for="lang-zh">中文</label>
+    <label for="lang-en">English</label>
+  </div>
+
+  <div class="zh">
+    <header>
+      <h1>NOICpp 隐私政策</h1>
+      <p class="sub">最后更新：2026-11-30</p>
+    </header>
+
+    <div class="note">
+      NOICpp 是一款面向信息学竞赛学习者的 C++ 集成开发环境。本政策说明 NOICpp 如何处理数据。
+    </div>
+
+    <h2>一、我们不收集什么</h2>
+    <p>NOICpp <strong>不收集、不上传、不共享任何个人信息</strong>：</p>
+    <ul>
+      <li>不收集姓名、邮箱、电话、身份证件等身份信息</li>
+      <li>不收集设备标识、硬件指纹、位置信息</li>
+      <li>不含遥测、埋点、广告、崩溃自动上报</li>
+      <li>不要求注册账号或登录，<strong>没有服务端账号体系</strong></li>
+    </ul>
+
+    <h2>二、数据保存在哪里</h2>
+    <p>应用产生的数据<strong>全部保存在你自己的电脑上</strong>，我们无法访问：</p>
+    <table>
+      <thead><tr><th>数据</th><th>位置</th></tr></thead>
+      <tbody>
+        <tr><td>配置、会话恢复、最近打开文件</td><td><code>%AppData%\NOICpp\</code></td></tr>
+        <tr><td>工作目录（源码、编译产物）</td><td>你选择的目录（默认是桌面下的 <code>mycode</code>）</td></tr>
+        <tr><td>内置 MinGW64 编译链与 clangd 语言服务器的解压副本</td><td><code>%AppData%\NOICpp\</code> 下的缓存目录</td></tr>
+      </tbody>
+    </table>
+    <p>从 Microsoft Store 安装的版本运行在 MSIX 容器中，上述路径会落在
+      <code>%LOCALAPPDATA%\Packages\&lt;包家族名&gt;\LocalCache\</code> 下；
+      卸载应用时 Windows 会清理这部分数据。你自己创建的源码与工作目录不会被删除。</p>
+
+    <h2>三、编译与智能补全</h2>
+    <p>NOICpp 内置 MinGW64 编译工具链和 clangd 语言服务器。编译、补全、诊断、格式化<strong>全部在你的电脑上本地完成</strong>：</p>
+    <ul>
+      <li>编译产物由 g++ 在本地生成，不上传</li>
+      <li>clangd 以本地进程运行，通过本机管道通信，<strong>不访问互联网</strong></li>
+      <li>格式化（astyle）同样在本地执行</li>
+    </ul>
+
+    <h2>四、网络访问</h2>
+    <p>NOICpp <strong>不会主动发起任何网络请求</strong>。应用没有网络功能，也不读取远程内容。
+      如果你把源码目录放在网盘同步盘里，那是网盘软件自身的行为，与 NOICpp 无关。</p>
+
+    <h2>五、第三方组件</h2>
+    <p>NOICpp 以内嵌资源形式分发以下开源组件（均为本地运行，不联网）：</p>
+    <ul>
+      <li>MinGW-w64 / GCC（GPL + GCC Runtime Library Exception）</li>
+      <li>LLVM / clangd（Apache-2.0 with LLVM Exceptions）</li>
+      <li>Avalonia 框架与 AvaloniaEdit（MIT）</li>
+      <li>CommonMark.NET（BSD-2-Clause）、LZMA / 7-Zip</li>
+    </ul>
+
+    <h2>六、卸载</h2>
+    <p>在「设置 → 应用」中卸载 NOICpp 即可删除程序。你自己创建的工作目录不会被删除，需要时请自行处理。</p>
+
+    <h2>七、联系我们</h2>
+    <p>如对本政策有任何疑问，请联系：<span class="todo">【你的邮箱】</span><br>
+      在 Microsoft Store 中提交评论也可以直接与我们取得联系。</p>
+
+    <footer>© 2026 NOICpp　·　本文档为 NOICpp 官方隐私政策。</footer>
+  </div>
+
+  <div class="en">
+    <header>
+      <h1>NOICpp Privacy Policy</h1>
+      <p class="sub">Last updated: 2026-11-30</p>
+    </header>
+
+    <div class="note">
+      NOICpp is a C++ integrated development environment for students preparing for informatics
+      olympiad competitions. This policy explains how NOICpp handles data.
+    </div>
+
+    <h2>What we do NOT collect</h2>
+    <p>NOICpp <strong>does not collect, upload, or share any personal information</strong>:</p>
+    <ul>
+      <li>No names, email addresses, phone numbers, or identity documents</li>
+      <li>No device identifiers, hardware fingerprints, or location data</li>
+      <li>No telemetry, no analytics, no advertising, no automatic crash reporting</li>
+      <li>No account registration or sign-in — NOICpp has no server-side account system</li>
+    </ul>
+
+    <h2>Where your data lives</h2>
+    <p>All data produced by the app is stored <strong>on your own computer</strong> and is never transmitted to us:</p>
+    <table>
+      <thead><tr><th>Data</th><th>Location</th></tr></thead>
+      <tbody>
+        <tr><td>Settings, session restore, recently opened files</td><td><code>%AppData%\NOICpp\</code></td></tr>
+        <tr><td>Workspace (source code, build output)</td><td>The folder you choose (default: <code>mycode</code> on your Desktop)</td></tr>
+        <tr><td>Extracted copy of the bundled MinGW64 toolchain and clangd language server</td><td>A cache folder under <code>%AppData%\NOICpp\</code></td></tr>
+      </tbody>
+    </table>
+    <p>The Microsoft Store version runs inside an MSIX container, so these paths are redirected to
+      <code>%LOCALAPPDATA%\Packages\&lt;package family name&gt;\LocalCache\</code>. Windows removes that
+      data when you uninstall the app. Source files and workspaces you created are never deleted.</p>
+
+    <h2>Compilation and IntelliSense</h2>
+    <p>NOICpp bundles the MinGW64 toolchain and the clangd language server. Building, completion,
+      diagnostics, and formatting all happen <strong>locally on your machine</strong>:</p>
+    <ul>
+      <li>Build output is produced by g++ locally and is never uploaded</li>
+      <li>clangd runs as a local process and talks over a local pipe — it never reaches the internet</li>
+      <li>Formatting (astyle) also runs locally</li>
+    </ul>
+
+    <h2>Network access</h2>
+    <p>NOICpp <strong>does not initiate any network requests</strong>. The app has no networking features
+      and does not load remote content. If you keep your sources in a cloud-synced folder, that is your
+      sync client's behaviour, not NOICpp's.</p>
+
+    <h2>Third-party components</h2>
+    <p>NOICpp ships the following open-source components as embedded resources — all local, all offline:</p>
+    <ul>
+      <li>MinGW-w64 / GCC (GPL + GCC Runtime Library Exception)</li>
+      <li>LLVM / clangd (Apache-2.0 with LLVM Exceptions)</li>
+      <li>Avalonia and AvaloniaEdit (MIT)</li>
+      <li>CommonMark.NET (BSD-2-Clause), LZMA / 7-Zip</li>
+    </ul>
+
+    <h2>Uninstalling</h2>
+    <p>Uninstall NOICpp from Settings → Apps to remove the program. Workspace files you created are
+      not deleted.</p>
+
+    <h2>Contact</h2>
+    <p>Questions about this policy? Email us at: <span class="todo">[your email]</span><br>
+      You can also reach us by leaving a review on the Microsoft Store.</p>
+
+    <footer>© 2026 NOICpp · This is the official NOICpp privacy policy.</footer>
+  </div>
+
+</div>
+</body>
+</html>
